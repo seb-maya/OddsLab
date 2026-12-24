@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IntelliJ IDEA & editor files
+.idea/
+.vscode/
+*.iml
+
+# Streamlit secrets (never commit API keys or credentials)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
